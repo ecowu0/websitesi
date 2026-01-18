@@ -1,0 +1,81 @@
+:root{
+    --max-width: 1100px;
+    --buttonPrimary:#8C30F5;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+li{
+    list-style-type: none;
+}
+
+.container{
+    max-width: var(--max-width);
+    margin: 0 auto;
+    
+}
+.HeroHeader{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    background-image: url(img/AppLandingPage4.svg);
+
+}
+
+.HeaderLeft{
+    display: flex;
+    align-items: center;
+}
+
+.HeaderRight{
+    display: flex;
+   
+}
+
+.HeroLinks{
+    display: flex;
+    gap: 32px;
+    margin-left: 36px
+}
+
+.HeroLink > a{
+    font-weight: 500;
+}
+
+.HeroMain{
+    display: flex;
+    padding-top: 50px;
+
+
+}
+
+.HeroMainTittle{
+    font-size: 72px;
+    font-weight: 800;
+    text-shadow: 16px 4px 26px rgba(66, 68, 90, 1);
+    margin-top: 100px;
+    line-height: 98px;
+}
+
+.HeroMainCta{
+    background: var(--buttonPrimary);
+    color: #ffffff;
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: 6px;
+    margin-top: 40px;
+    
+
+}
+
+
+
